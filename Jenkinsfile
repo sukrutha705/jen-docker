@@ -9,7 +9,7 @@ pipeline{
             stage('Build & execute code'){
                 steps{
                     echo 'Building docker image'
-                    bat '"C:\Users\sukru\AppData\Local\Programs\Python\Python312\python.exe" first.py'
+                    bat "C:\\Users\\sukru\\AppData\\Local\\Programs\\Python\\Python312\\python.exe first.py"
                 }
             }
 
